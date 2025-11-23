@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Background Color</title>
+    <style>
+        body{
+            text-align:center;
+            padding-top:50px;
+            font-family:Arial;
+        }
+
+        button{
+            padding:10px 20px;
+            font-size:18px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="changeColor()">Change Background Color</button>
+
+    <script>
+        function changeColor() {
+            // Generate random color in HEX
+            const randomColor = '#' + Math.floor(Math.random() * 16777215).toString(16);
+            
+            // Apply to background
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+
+</body>
+</html>
+
